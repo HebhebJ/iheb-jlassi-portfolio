@@ -1,5 +1,6 @@
 import './App.css'
 import profileImage from './assets/iheb-profile.jpg'
+import cafeImage from './assets/iheb-cafe.jpg'
 
 const proofBlocks = [
   {
@@ -111,12 +112,18 @@ function App() {
           </div>
         </a>
 
-        <nav>
-          <a href="#proof">Proof</a>
-          <a href="#projects">Projects</a>
-          <a href="#focus">Focus</a>
-          <a href="#contact">Contact</a>
-        </nav>
+        <div className="topbar-right">
+          <nav className="nav-links">
+            <a href="#proof">Proof</a>
+            <a href="#projects">Projects</a>
+            <a href="#focus">Focus</a>
+            <a href="#moments">Moments</a>
+            <a href="#contact">Contact</a>
+          </nav>
+          <a className="button tertiary topbar-cta" href="#contact">
+            Let&apos;s talk
+          </a>
+        </div>
       </header>
 
       <main id="top">
@@ -264,6 +271,26 @@ function App() {
           </div>
         </section>
 
+        <section id="moments" className="moments-section panel">
+          <div className="moments-image-wrap">
+            <img src={cafeImage} alt="Iheb in a casual moment outside coding" />
+          </div>
+
+          <div className="moments-copy">
+            <span className="section-label">Beyond code</span>
+            <h2>Still building, even when I step away from the screen.</h2>
+            <p>
+              I like engineering culture in real life too — discussions, side projects, and moments where ideas get
+              sharper before they become commits.
+            </p>
+            <div className="moments-tags">
+              <span>Student builder</span>
+              <span>Systems thinker</span>
+              <span>Continuous learner</span>
+            </div>
+          </div>
+        </section>
+
         <section id="contact" className="contact-section panel">
           <div>
             <span className="section-label">Contact / opportunity</span>
@@ -284,6 +311,25 @@ function App() {
           </div>
         </section>
       </main>
+
+      <footer className="site-footer panel">
+        <div>
+          <strong>Iheb Jlassi</strong>
+          <p>Software engineering student building full-stack, realtime, and AI-powered systems.</p>
+        </div>
+
+        <div className="footer-links">
+          <a href="#top">Top</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+          <a href="https://github.com/hebhebJ" target="_blank" rel="noreferrer">
+            GitHub
+          </a>
+          <a href="https://tn.linkedin.com/in/iheb-jlassi-0763412b7" target="_blank" rel="noreferrer">
+            LinkedIn
+          </a>
+        </div>
+      </footer>
     </div>
   )
 }
