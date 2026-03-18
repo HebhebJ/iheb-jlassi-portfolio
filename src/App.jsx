@@ -1,4 +1,5 @@
 import './App.css'
+import profileImage from './assets/iheb-profile.jpg'
 
 const proofBlocks = [
   {
@@ -147,6 +148,10 @@ function App() {
           </div>
 
           <aside className="system-card">
+            <div className="profile-visual">
+              <img src={profileImage} alt="Iheb Jlassi" />
+            </div>
+
             <div className="system-card-header">
               <span className="status-dot" />
               <p>ENGINEERING PROFILE</p>
