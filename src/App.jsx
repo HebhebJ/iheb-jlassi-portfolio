@@ -1,3 +1,4 @@
+import { useState } from 'react'
 import './App.css'
 import profileImage from './assets/iheb-profile.jpg'
 import cafeImage from './assets/iheb-cafe.jpg'
@@ -97,6 +98,9 @@ const principles = [
 ]
 
 function App() {
+  const [menuOpen, setMenuOpen] = useState(false)
+  const closeMenu = () => setMenuOpen(false)
+
   return (
     <div className="page-shell">
       <div className="ambient-grid" />
@@ -104,7 +108,7 @@ function App() {
       <div className="ambient-orbit ambient-orbit-right" />
 
       <header className="topbar">
-        <a className="brand" href="#top" aria-label="Iheb Jlassi home">
+        <a className="brand" href="#top" aria-label="Iheb Jlassi home" onClick={closeMenu}>
           <span className="brand-mark">IJ</span>
           <div>
             <strong>Iheb Jlassi</strong>
@@ -112,15 +116,36 @@ function App() {
           </div>
         </a>
 
-        <div className="topbar-right">
+        <button
+          className={`menu-toggle ${menuOpen ? 'open' : ''}`}
+          type="button"
+          aria-label="Toggle navigation"
+          aria-expanded={menuOpen}
+          onClick={() => setMenuOpen((prev) => !prev)}
+        >
+          <span />
+          <span />
+        </button>
+
+        <div className={`topbar-right ${menuOpen ? 'open' : ''}`}>
           <nav className="nav-links">
-            <a href="#proof">Proof</a>
-            <a href="#projects">Projects</a>
-            <a href="#focus">Focus</a>
-            <a href="#moments">Moments</a>
-            <a href="#contact">Contact</a>
+            <a href="#proof" onClick={closeMenu}>
+              Proof
+            </a>
+            <a href="#projects" onClick={closeMenu}>
+              Projects
+            </a>
+            <a href="#focus" onClick={closeMenu}>
+              Focus
+            </a>
+            <a href="#moments" onClick={closeMenu}>
+              Moments
+            </a>
+            <a href="#contact" onClick={closeMenu}>
+              Contact
+            </a>
           </nav>
-          <a className="button tertiary topbar-cta" href="#contact">
+          <a className="button tertiary topbar-cta" href="#contact" onClick={closeMenu}>
             Let&apos;s talk
           </a>
         </div>
@@ -313,21 +338,28 @@ function App() {
       </main>
 
       <footer className="site-footer panel">
-        <div>
-          <strong>Iheb Jlassi</strong>
-          <p>Software engineering student building full-stack, realtime, and AI-powered systems.</p>
+        <div className="footer-main">
+          <div className="footer-brand">
+            <strong>Iheb Jlassi</strong>
+            <p>Software engineering student building full-stack, realtime, and AI-powered systems.</p>
+          </div>
+
+          <div className="footer-links">
+            <a href="#top">Top</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+            <a href="https://github.com/hebhebJ" target="_blank" rel="noreferrer">
+              GitHub
+            </a>
+            <a href="https://tn.linkedin.com/in/iheb-jlassi-0763412b7" target="_blank" rel="noreferrer">
+              LinkedIn
+            </a>
+          </div>
         </div>
 
-        <div className="footer-links">
-          <a href="#top">Top</a>
-          <a href="#projects">Projects</a>
-          <a href="#contact">Contact</a>
-          <a href="https://github.com/hebhebJ" target="_blank" rel="noreferrer">
-            GitHub
-          </a>
-          <a href="https://tn.linkedin.com/in/iheb-jlassi-0763412b7" target="_blank" rel="noreferrer">
-            LinkedIn
-          </a>
+        <div className="footer-meta">
+          <span>© {new Date().getFullYear()} Iheb Jlassi</span>
+          <span>Built with React + Vite</span>
         </div>
       </footer>
     </div>
