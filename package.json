@@ -1,27 +1,54 @@
 {
-  "name": "portfolio",
+  "name": "my-portfolio",
+  "version": "1.0.0",
   "private": true,
-  "version": "0.0.0",
-  "type": "module",
+  "description": "Portfolio website for Iheb Jlassi, final-year Software Architecture Engineering student at ESPRIT focused on backend-first full-stack systems, DevOps, real-time applications, and applied AI.",
+  "author": "Iheb Jlassi",
+  "repository": "https://github.com/HebhebJ/iheb-jlassi-portfolio",
+  "license": "MIT",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "lint": "eslint .",
-    "preview": "vite preview"
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
   },
   "dependencies": {
-    "react": "^19.2.4",
-    "react-dom": "^19.2.4"
+    "@emotion/react": "^11.10.5",
+    "@mantine/carousel": "^5.10.3",
+    "@mantine/core": "^5.10.3",
+    "@mantine/hooks": "^5.10.3",
+    "@next/font": "^13.4.13",
+    "@portabletext/react": "^2.0.0",
+    "@tailwindcss/line-clamp": "^0.4.2",
+    "@tailwindcss/typography": "^0.5.9",
+    "@types/node": "18.11.18",
+    "@types/react": "18.0.27",
+    "@types/react-dom": "18.0.10",
+    "classnames": "^2.3.2",
+    "clsx": "^1.2.1",
+    "embla-carousel-react": "^7.0.9",
+    "framer-motion": "^8.5.4",
+    "next": "^13.3.0",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "sharp": "^0.33.4",
+    "styled-components": "^5.2.0",
+    "tailwindcss": "^3.2.4",
+    "typescript": "4.9.4"
   },
   "devDependencies": {
-    "@eslint/js": "^9.39.4",
-    "@types/react": "^19.2.14",
-    "@types/react-dom": "^19.2.3",
-    "@vitejs/plugin-react": "^6.0.0",
-    "eslint": "^9.39.4",
-    "eslint-plugin-react-hooks": "^7.0.1",
-    "eslint-plugin-react-refresh": "^0.5.2",
-    "globals": "^17.4.0",
-    "vite": "^8.0.0"
+    "@fullhuman/postcss-purgecss": "^5.0.0",
+    "autoprefixer": "^10.4.13",
+    "eslint": "^8.32.0",
+    "eslint-config-next": "^13.1.4",
+    "postcss": "^8.4.21",
+    "postcss-preset-env": "^7.8.3",
+    "prettier": "^2.8.3"
+  },
+  "prettier": {
+    "arrowParens": "always",
+    "singleQuote": true,
+    "tabWidth": 2,
+    "trailingComma": "none"
   }
 }
